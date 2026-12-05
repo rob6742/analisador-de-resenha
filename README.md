@@ -1,10 +1,10 @@
 # analisador-de-resenha
-## mega analisador de resenha(apenas testado no python 3.12)
+## mega analisador de resenha
 ### clonar:
 ```
 git clone https://github.com/rob6742/analisador-de-resenha.git
 ```
-### instalar as dependencias:
+### instalar as dependencias(tenha certeza que o pip esta atualizado):
 ```
 pip install pygame ultralytics
 ```
