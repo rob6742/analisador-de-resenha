@@ -38,7 +38,7 @@ def play_audio():
 model = YOLO("yolo26s.pt")
 
 # Start webcam detection
-results = model.predict(source=1, classes=[0], show=True, verbose=True, stream=True)
+results = model.predict(source=0, classes=[0], show=True, verbose=False, stream=True)
 
 for r in results:
     if r.boxes is not None and len(r.boxes) > 0:
